@@ -1,0 +1,22 @@
+{
+  "name": "antigravity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @antigravity/dashboard",
+    "build": "npm run build -w @antigravity/proxy-router && npm run build -w @antigravity/dashboard",
+    "lint": "npm run lint -w @antigravity/proxy-router && npm run lint -w @antigravity/dashboard",
+    "typecheck": "npm run typecheck -ws --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "eslint": "^9.25.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
